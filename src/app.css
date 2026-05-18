@@ -1,0 +1,127 @@
+:root {
+  /* Color tokens */
+  --bg-window: rgba(14, 14, 18, 0.94);
+  --bg-elev-1: rgba(255, 255, 255, 0.045);
+  --bg-elev-2: rgba(255, 255, 255, 0.08);
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-default: rgba(255, 255, 255, 0.12);
+  --border-gold: rgba(245, 197, 66, 0.35);
+  --border-gold-strong: rgba(245, 197, 66, 0.55);
+
+  --text-primary: #f4f4f5;
+  --text-secondary: rgba(244, 244, 245, 0.72);
+  --text-tertiary: rgba(244, 244, 245, 0.5);
+  --text-muted: rgba(244, 244, 245, 0.38);
+  --text-on-gold: #1a1a1a;
+
+  --gold: #f5c542;
+  --gold-bright: #ffd86b;
+  --gold-deep: #d4a017;
+  --gold-soft: rgba(245, 197, 66, 0.55);
+  --gold-tint: rgba(245, 197, 66, 0.1);
+  --gold-focus: rgba(245, 197, 66, 0.18);
+
+  --danger: #f87171;
+  --success: #6ee7b7;
+  --info: #93c5fd;
+
+  /* Spacing scale (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 999px;
+
+  /* Typography */
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui,
+    sans-serif;
+  --font-mono: "SF Mono", ui-monospace, "JetBrains Mono", Menlo, monospace;
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-md: 13px;
+  --text-lg: 14px;
+  --text-xl: 15px;
+
+  /* Easing & motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 140ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+
+  /* Shadows */
+  --shadow-panel:
+    0 0 24px rgba(245, 197, 66, 0.18),
+    0 12px 36px rgba(0, 0, 0, 0.55);
+  --shadow-button-hover: 0 4px 14px rgba(245, 197, 66, 0.32);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-size: var(--text-md);
+  line-height: 1.45;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: none;
+}
+
+/* Custom scrollbars within panels */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

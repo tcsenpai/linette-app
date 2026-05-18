@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+.svelte-kit/
+build/
+dist/
+src-tauri/target/
+src-tauri/gen/schemas/
+*.log
+.env
+.env.local
+.vscode/
+.idea/
